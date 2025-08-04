@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>First Form(basic)</h1>
+    <form>
+ <label for="First Name">First Name</label><br>
+ <input type="text" minlength="5"  placeholder="Enter Name" id="First Name" required/><br>
+
+<label for="Last Name">Last Name</label><br>
+ <input type="text" minlength="5" maxlength="10" placeholder="Last Name" id="Last Name" required/><br>
+
+<label for="E-Mail">E-Mail</label>
+ <input type="email" placeholder="E-Mail" id="E-Mail" required/><br>
+
+<label for="DOB">DOB</label>
+ <input type="date" min="2005-01-01"  id="DOB" required/>
+
+ <label for="Age">Age</label>
+ <input type="number" min="18" max="50" step="2" id="age" value="18" readonly required/>
+
+
+ <label for="Contact Number">Contact Number</label>
+ <input type="text" minlength="10" maxlength="10" placeholder="Contact Number" id="Contact Number" required/><br>
+ 
+ <label for="Description">Description</label>
+ <textarea id= "mesage" maxlength="50" placeholder="Description" id="Description" required></textarea>
+
+ <label for="File">File</label>
+ <input type="file" placeholder="File" id="File" required/><br>
+
+<label for="Search">Search</label>
+ <input type="search" minlength="10" maxlength="500" placeholder = "Search" id="Search" required/><br>
+
+
+ <label for="Password">Password</label>
+ <input type="password" maxlength="8" placeholder="Password" id="Password" required/><br>
+
+<label for="File">File</label>
+ <input type="file" placeholder="File" id="File" required/><br>
+ <p>what is your gender?</p>
+<label for="male">male</label>
+ <input type="radio" name="gender" id="male" required/><br>
+
+ <label for="female">female</label>
+ <input type="radio" name="gender" id="female" required/><br>
+
+
+<P>what are your skills?</P>
+<label for="C">C</label>
+ <input type="checkbox" name="course"  id="C"/><br>
+
+<label for="C++">C++</label>
+ <input type="checkbox" name="course"  id="C++"/><br>
+
+ <label for="DSA">DSA</label>
+ <input type="checkbox" name="course" id="DSA"/><br>
+
+
+
+
+
+
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+    </form>
+</body>
+</html>
